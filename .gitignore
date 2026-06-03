@@ -5,3 +5,6 @@ abstract_python_ip_geolocation.egg-info
 dev_test.py
 .vscode
 *.history
+# Demo / scratch notebooks must not be committed.
+*.ipynb
+.ipynb_checkpoints/
